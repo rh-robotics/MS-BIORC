@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.subsystems.pedro.procedures;
+package pedro.procedures;
 
 import com.pedropathing.math.Pose;
 import com.pedropathing.revhub.localizers.OTOSConfig;
