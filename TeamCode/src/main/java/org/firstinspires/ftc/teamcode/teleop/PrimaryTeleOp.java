@@ -93,6 +93,7 @@ public class PrimaryTeleOp extends OpMode {
         backLeft.setPower(forward - strafe - rotate);
         frontRight.setPower(forward - strafe + rotate);
         backRight.setPower(forward + strafe - rotate);
+
         launcher.setPower(launchPower);
         intake.setPower(intakePower);
         servoLeft.setPower(servoIntake);
